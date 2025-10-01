@@ -1,0 +1,127 @@
+
+/* Use it on the body */
+
+
+  
+
+
+body {
+  font-family:'roboto';
+  background-color: white;
+  width: auto;
+  height: 1440px;
+}
+   
+
+    .top {
+
+          background-color: #F2F2F2;
+          width: 100%;
+          height: 500px;
+          display: flex;
+          text-align: center;
+          align-items: center;
+          justify-content: center;
+      
+    }
+
+
+    h1 {   
+  font-family:'roboto', sans-serif;
+   
+  font-weight: 700;
+   font-size: 24px;
+   line-height: 141%;
+   letter-spacing: 0%;
+   margin-bottom: 10px;
+    }
+  p {     
+      font-size: 20px;
+      font-weight: 400;
+      letter-spacing: 0%;
+    align-content: center;
+       
+  }
+
+        button {
+      display: inline-block;
+      background-color: black;
+      
+      border-radius: 5px;
+      color: white;
+      padding:12px 24px;
+      
+    
+     border: 60px 200px;
+        
+  }
+  .middle  {
+    font-family: 'roborto';
+    margin-top: 30px;
+  background-color: #F2F2F2;
+          width: 100%;
+          height: 240px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+        flex-flow:row;
+        
+          
+
+  }  
+
+h2{
+
+height: 45px;
+width: 307px;
+font-size: 32px;
+line-height: 141%;
+align-items: center;
+margin: 0px;
+
+
+
+}
+
+p {
+font-size: 32px;
+width:301px;
+height:45px;
+
+}
+
+
+
+.right {
+align-items:center;
+}
+
+.last {
+margin-top: 30px;
+     background-color: #F2F2F2;
+          width: 100%;
+          height: 568px;
+          text-align: center;
+          align-items: center;
+          
+
+}
+h3{
+  size: 15px;
+align-items: center;
+justify-content: center;
+}
+
+
+
+    
+
+
+
+
+
+
+
+
+
+    
